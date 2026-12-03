@@ -1,0 +1,13 @@
+.env
+__pycache__/
+*.pyc
+node_modules/
+.DS_Store
+
+# Organizer-only material (question banks, reference solutions) must never be committed.
+organizers/
+*-organizers/
+*question-bank*
+reference/
+reference-js/
+solutions/
